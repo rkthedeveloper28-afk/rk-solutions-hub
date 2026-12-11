@@ -1,0 +1,9 @@
+{
+  "name": "RK Solutions Hub",
+  "short_name": "RK Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "description": "Software Solutions & Custom Engineering Portal by RK Group of Industries"
+}
