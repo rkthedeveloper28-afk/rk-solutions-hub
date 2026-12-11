@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RK Solutions Hub | RK Group of Industries</title>
+  <meta name="description" content="Enterprise Software Solutions, AI Engines, and Custom Product Engineering by RK Group of Industries." />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#0a0f1c" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="rk-badge">RK</div>
+      <div>
+        <h1>RK Solutions Hub</h1>
+        <p class="subtitle">RK Group of Industries • Software Park Portal</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#estimator">Cost Estimator</a>
+      <a href="#rfp">Client RFP</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Banner -->
+    <section class="hero">
+      <span class="pill">DAY 1 DIGITAL HEADQUARTERS</span>
+      <h2>End-to-End Software Products &amp; Custom Engineering</h2>
+      <p>
+        From ready-to-deploy AI assistants and institutional management suites to bespoke web, mobile APK, and IoT platforms built from scratch.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Explore Ready Products</a>
+        <a href="#estimator" class="btn btn-secondary">Estimate Custom Build</a>
+      </div>
+    </section>
+
+    <!-- Ready-Made Product Wing -->
+    <section id="products" class="section">
+      <div class="section-header">
+        <div>
+          <h3>Ready-Made Software Suite</h3>
+          <p>Live production engines and scalable templates ready for deployment</p>
+        </div>
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ai">AI &amp; Data</button>
+          <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+          <button class="filter-btn" data-filter="utility">Apps &amp; Media</button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- Custom Software Estimator -->
+    <section id="estimator" class="section">
+      <div class="section-header">
+        <div>
+          <h3>Custom Software Estimator</h3>
+          <p>Configure your project requirements to get an instant module &amp; timeline blueprint</p>
+        </div>
+      </div>
+
+      <div class="estimator-box">
+        <div class="form-grid">
+          <div class="field">
+            <label for="platformSelect">Solution Type</label>
+            <select id="platformSelect">
+              <option value="web">Progressive Web App (PWA) / Portal</option>
+              <option value="apk">Android Mobile App (APK)</option>
+              <option value="ai">Custom Document AI / RAG Assistant</option>
+              <option value="erp">Business ERP / Attendance &amp; Billing Suite</option>
+              <option value="iot">ESP32 IoT &amp; Sensor Dashboard</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="scaleSelect">Deployment Scale</label>
+            <select id="scaleSelect">
+              <option value="startup">MVP / Startup (Core Modules)</option>
+              <option value="sme">SME / Institution (Multi-Role + Analytics)</option>
+              <option value="enterprise">Industrial Park / Enterprise (Full Custom)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="offlineCheck">Offline-First &amp; Zero-Cloud Storage</label>
+            <select id="offlineCheck">
+              <option value="yes">Yes (Service Worker + Local DB)</option>
+              <option value="cloud">Cloud Sync (Firebase / API)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="estimate-result" id="estimateResult">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Client RFP / Project Intake -->
+    <section id="rfp" class="section">
+      <div class="section-header">
+        <div>
+          <h3>Submit a Custom Project Request (RFP)</h3>
+          <p>Log client requirements locally on Day 1 (exportable as JSON for your records)</p>
+        </div>
+        <button id="exportRfpBtn" class="btn btn-secondary btn-sm">Export Logs (JSON)</button>
+      </div>
+
+      <div class="rfp-layout">
+        <form id="rfpForm" class="card form-card">
+          <div class="field">
+            <label for="clientName">Client / Organization Name</label>
+            <input type="text" id="clientName" placeholder="e.g., Sriperumbudur Manufacturing Ltd." required />
+          </div>
+          <div class="field">
+            <label for="clientContact">Email or Phone</label>
+            <input type="text" id="clientContact" placeholder="e.g., contact@company.com" required />
+          </div>
+          <div class="field">
+            <label for="projectBrief">Problem Statement &amp; Key Features</label>
+            <textarea id="projectBrief" rows="4" placeholder="Describe the workflow, users, or software product you want built..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Log Project Inquiry</button>
+        </form>
+
+        <div class="card queue-card">
+          <h4>Logged Client Inquiries (<span id="inquiryCount">0</span>)</h4>
+          <div id="inquiryList" class="inquiry-list">
+            <p class="empty-msg">No inquiries logged yet. Submit a test brief on the left.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 RK Group of Industries • Founded by Ranjithkumar V (RK) • Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
